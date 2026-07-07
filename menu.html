@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu – Ceylon Brew Café</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Ceylon Brew Café</div>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <h1>Our Menu</h1>
+  <p>Handcrafted coffee, premium baked goods, and savory cafe bites.</p>
+</div>
+
+<section class="section" style="background: var(--cream);">
+  <div class="section-inner">
+
+    <div class="menu-filter">
+      <button class="filter-btn active" data-filter="all">All Items</button>
+      <button class="filter-btn" data-filter="coffee">Coffee</button>
+      <button class="filter-btn" data-filter="snacks">Snacks & Bites</button>
+    </div>
+
+    <div class="card-grid">
+      <div class="coffee-card" data-category="coffee">
+        <img src="images/coffee1.jpg" alt="Ceylon Espresso" />
+        <div class="card-body">
+          <span class="menu-badge">Coffee</span>
+          <h3>Ceylon Espresso</h3>
+          <p>Rich and bold Sri Lankan coffee, single-origin from the central highlands.</p>
+          <span class="card-price">Rs. 650</span>
+        </div>
+      </div>
+      <div class="coffee-card" data-category="coffee">
+        <img src="images/coffee2.jpg" alt="Cappuccino" />
+        <div class="card-body">
+          <span class="menu-badge">Coffee</span>
+          <h3>Cappuccino</h3>
+          <p>Classic cappuccino with velvety microfoam and a dusting of Ceylon cacao.</p>
+          <span class="card-price">Rs. 800</span>
+        </div>
+      </div>
+      <div class="coffee-card" data-category="coffee">
+        <img src="images/coffee3.jpg" alt="Cinnamon Latte" />
+        <div class="card-body">
+          <span class="menu-badge">Coffee</span>
+          <h3>Cinnamon Latte</h3>
+          <p>Made with authentic Ceylon cinnamon bark — warm, sweet, and aromatic.</p>
+          <span class="card-price">Rs. 950</span>
+        </div>
+      </div>
+      <div class="coffee-card" data-category="coffee">
+        <img src="images/coffee4.jpg" alt="Kithul Coffee" />
+        <div class="card-body">
+          <span class="menu-badge">Coffee</span>
+          <h3>Kithul Coffee</h3>
+          <p>Sweetened naturally with traditional Sri Lankan kithul treacle syrup.</p>
+          <span class="card-price">Rs. 900</span>
+        </div>
+      </div>
+
+      <div class="coffee-card" data-category="snacks">
+        <img src="images/snack1.jpg" alt="Butter Croissant" />
+        <div class="card-body">
+          <span class="menu-badge">Snack</span>
+          <h3>Butter Croissant</h3>
+          <p>Freshly baked, light, and flaky authentic French-style butter croissant.</p>
+          <span class="card-price">Rs. 450</span>
+        </div>
+      </div>
+      
+      <div class="coffee-card" data-category="snacks">
+        <img src="images/snack2.jpg" alt="Blueberry Muffin" />
+        <div class="card-body">
+          <span class="menu-badge">Snack</span>
+          <h3>Blueberry Muffin</h3>
+          <p>Soft and moist muffin bursting with fresh blueberries and a crumb top.</p>
+          <span class="card-price">Rs. 380</span>
+        </div>
+      </div>
+
+      <div class="coffee-card" data-category="snacks">
+        <img src="images/snack3.jpg" alt="Smoked Chicken Sandwich" />
+        <div class="card-body">
+          <span class="menu-badge">Snack</span>
+          <h3>Smoked Chicken Sandwich</h3>
+          <p>Grilled panini bread with smoked chicken, cheese, and fresh lettuce.</p>
+          <span class="card-price">Rs. 750</span>
+        </div>
+      </div>
+
+      <div class="coffee-card" data-category="snacks">
+        <img src="images/snack4.jpg" alt="Double Chocolate Brownie" />
+        <div class="card-body">
+          <span class="menu-badge">Snack</span>
+          <h3>Double Chocolate Brownie</h3>
+          <p>Rich, fudgy chocolate brownie served warm. A perfect pairing for an Espresso.</p>
+          <span class="card-price">Rs. 400</span>
+        </div>
+      </div>
+
+      <div class="coffee-card" data-category="snacks">
+        <img src="images/snack5.jpg" alt="Chicken Pastry" />
+        <div class="card-body">
+          <span class="menu-badge">Snack</span>
+          <h3>Classic Chicken Pastry</h3>
+          <p>Flaky, golden-brown puff pastry filled with a mildly spiced savory chicken filling.</p>
+          <span class="card-price">Rs. 300</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="menu-empty">No items in this category.</p>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">Ceylon Brew Café</span>
+    <p>© 2026 Ceylon Brew Café | Sri Lankan Specialty Coffee</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
